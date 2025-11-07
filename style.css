@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    min-height: 200vh;
+}
+
+.sign_up_button {
+    position: fixed;
+    right: 50px;
+    bottom: 50px;
+
+    padding: 20px;
+    background: black;
+    color: white;
+    border-radius: 24px;
+}
+
+.welcome {
+    height: 500px;
+    background: rgb(144, 238, 221);
+    padding: 20px;
+    border-radius: 24px;
+    max-width: 1200px;
+    margin: 60px auto;
+    position: relative;
+}
+
+.image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 12px;
+    position: absolute;
+    box-shadow: rgb(0, 0, 0);
+}
+
+.image_1 {
+    bottom: 200px;
+    left: 50px;
+}
+
+.image_2 {
+    bottom: 140px;
+    left: 140px;
+}
+
+.image_3 {
+    bottom: 100px;
+    left: 230px;
+}
+
+.image_5 {
+    bottom: 50px;
+    left: 300px;
+}
+
+.image_6 {
+    bottom: 300px;
+    left: 50px;
+}
+
+.image_7 {
+    bottom: 390px;
+    left: 140px;
+}
+
+.image_9 {
+    bottom: 390px;
+    left: 230px;
+}
+
+.image_10 {
+    bottom: 300px;
+    left: 300px;
+}
+
+.image_11 {
+    bottom: 390px;
+    left: 390px;
+}
+
+.image_12 {
+    bottom: 390px;
+    left: 485px;
+}
+
+.image_13 {
+    bottom: 300px;
+    left: 540px;
+}
+
+.image_14 {
+    bottom: 200px;
+    left: 540px;
+}
+
+.image_15 {
+    bottom: 140px;
+    left: 490px;
+}
+
+.image_16 {
+    bottom: 100px;
+    left: 390px;
+}
+
+.image_17 {
+    bottom: 305px;
+    left: 600px;
+}
+
+.tours {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 60px;
+    max-width: 1400px;
+    margin: 60px auto;
+}
+
+.tours_images {
+    flex: 1;
+}
+
+.tours_images img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin-bottom: 24px;
+    border-radius: 12px;
+}
+
+.tours_info {
+    flex: 1;
+    position: sticky;
+    top: 20px;
+}
